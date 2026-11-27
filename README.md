@@ -53,3 +53,27 @@ The Dockerfile uses a multi-stage build:
 
 The final image contains the published application
 and the runtime required to execute it.
+
+## Docker Compose Infrastructure
+
+The project includes a local infrastructure based on Docker Compose.
+
+### Services
+
+- PostgreSQL 17
+- Adminer 6
+
+### Features
+
+- Custom Docker bridge network
+- Named volume for database persistence
+- Environment-based configuration
+- PostgreSQL healthcheck
+- Service startup dependency
+
+### Start infrastructure
+
+Copy `.env.example` to `.env` and configure a local password.
+
+```powershell
+docker compose up -d
