@@ -1,6 +1,8 @@
-﻿var environment =
+﻿using DevOpsPortfolio.App;
+
+var environment = EnvironmentConfiguration.Resolve(
     Environment.GetEnvironmentVariable("APP_ENV")
-    ?? "development";
+);
 
 Console.WriteLine(
     $"DevOps Portfolio started in {environment} environment."
