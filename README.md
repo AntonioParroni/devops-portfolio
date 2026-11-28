@@ -1,3 +1,9 @@
+[![CI Status](https://github.com/AntonioParroni/devops-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/AntonioParroni/devops-portfolio/actions)
+
+![.NET](https://img.shields.io/badge/.NET-9.0-512BD4?logo=dotnet)
+![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 # DevOps Portfolio
 
 A progressive DevOps learning project.
