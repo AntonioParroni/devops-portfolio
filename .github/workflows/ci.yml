@@ -57,6 +57,7 @@ jobs:
       - name: Build API Docker image
         run: docker build -t devopsportfolio-api:ci ./DevOpsPortfolio.Api
 
+      # Debug GitHub context
       - name: Debug GitHub context
         run: |
           echo "Repository: $GITHUB_REPOSITORY"
