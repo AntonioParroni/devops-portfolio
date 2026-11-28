@@ -83,3 +83,43 @@ Copy `.env.example` to `.env` and configure a local password.
 
 ```powershell
 docker compose up -d
+
+## ASP.NET Core API
+
+The portfolio includes a containerized ASP.NET Core
+Web API connected to PostgreSQL.
+
+### Architecture
+
+- ASP.NET Core 10
+- PostgreSQL 17
+- Npgsql
+- Docker Compose
+- Multi-stage Docker build
+
+### Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /health | Application health |
+| GET | /tasks | Retrieve tasks |
+| POST | /tasks | Create a task |
+
+### Start the infrastructure
+
+```bash
+docker compose up -d --build
+```
+
+### Test the API
+
+```bash
+curl http://localhost:5000/health
+curl http://localhost:5000/tasks
+```
+
+### Stop
+
+```bash
+docker compose down
+```

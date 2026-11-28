@@ -43,7 +43,27 @@ services:
     networks:
       - portfolio-net
 
+  api:
+    build:
+      context: ./DevOpsPortfolio.Api
+      dockerfile: Dockerfile
 
+    restart: unless-stopped
+
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__Default: Host=db;Port=5432;Database=${POSTGRES_DB};Username=${POSTGRES_USER};Password=${POSTGRES_PASSWORD}
+
+    ports:
+      - "127.0.0.1:5000:8080"
+
+    depends_on:
+      db:
+        condition: service_healthy
+
+    networks:
+      - portfolio-net
+      
 volumes:
   postgres_data:
 
