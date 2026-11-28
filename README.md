@@ -83,6 +83,7 @@ Copy `.env.example` to `.env` and configure a local password.
 
 ```powershell
 docker compose up -d
+```
 
 ## ASP.NET Core API
 
