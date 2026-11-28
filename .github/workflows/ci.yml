@@ -1,3 +1,4 @@
+
 name: DevOps Portfolio CI
 
 on:
@@ -20,6 +21,7 @@ jobs:
         with:
           dotnet-version: '10.0.x'
 
+      # Existing application and tests
       - name: Restore dependencies
         run: dotnet restore ./DevOpsPortfolio.Tests
 
@@ -34,3 +36,14 @@ jobs:
           output=$(APP_ENV=production dotnet run --no-build --configuration Release --project ./DevOpsPortfolio.App)
           echo "$output"
           [[ "$output" == *"production"* ]]
+
+      # New ASP.NET Core API
+      - name: Restore API dependencies
+        run: dotnet restore ./DevOpsPortfolio.Api
+
+      - name: Build API
+        run: dotnet build ./DevOpsPortfolio.Api -c Release --no-restore
+
+      # Docker image validation
+      - name: Build API Docker image
+        run: docker build -t devopsportfolio-api:ci ./DevOpsPortfolio.Api
