@@ -481,3 +481,13 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# Let's Encrypt certificates and ACME challenge files
+certbot/conf/*
+!certbot/conf/.gitkeep
+
+certbot/www/*
+!certbot/www/.gitkeep
+
+# Local backup files
+*.bak

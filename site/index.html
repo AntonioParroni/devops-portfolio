@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Antonio Parroni — Junior DevOps and Cloud Engineer portfolio.">
+  <title>Antonio Parroni | DevOps & Cloud</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1020;
+      --panel: rgba(18, 27, 49, .78);
+      --line: rgba(148, 163, 184, .18);
+      --text: #edf2ff;
+      --muted: #a7b3ca;
+      --cyan: #67e8f9;
+      --violet: #a78bfa;
+      --green: #86efac;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--text);
+      background:
+        radial-gradient(ellipse at 12% 5%, rgba(103,232,249,.13), transparent 34rem),
+        radial-gradient(ellipse at 90% 20%, rgba(167,139,250,.15), transparent 32rem),
+        var(--bg);
+      font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: auto; }
+    header { padding: 26px 0; border-bottom: 1px solid var(--line); }
+    nav { display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    .brand { font-weight:800; letter-spacing:-.04em; font-size:1.05rem; }
+    .brand span { color:var(--cyan); }
+    .navlinks { display:flex; gap:22px; color:var(--muted); font-size:.92rem; }
+    .navlinks a { text-decoration:none; }
+    .navlinks a:hover, .link:hover { color:var(--cyan); }
+    .hero { padding: 100px 0 76px; }
+    .eyebrow { color:var(--cyan); text-transform:uppercase; letter-spacing:.18em; font-size:.76rem; font-weight:800; }
+    h1 { max-width:850px; margin:18px 0; font-size:clamp(2.8rem, 7vw, 5.5rem); line-height:1.02; letter-spacing:-.065em; }
+    h1 .gradient { background:linear-gradient(100deg,var(--cyan),var(--violet)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .intro { max-width:680px; color:var(--muted); font-size:1.12rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
+    .button { display:inline-flex; align-items:center; gap:9px; padding:11px 17px; border:1px solid var(--line); border-radius:12px; text-decoration:none; font-weight:700; }
+    .button.primary { background:linear-gradient(100deg,#67e8f9,#a78bfa); color:#08101f; border:0; }
+    .button:hover { transform:translateY(-2px); transition:.2s ease; }
+    section { padding:34px 0 58px; }
+    .section-title { font-size:1.65rem; letter-spacing:-.04em; margin:0 0 8px; }
+    .section-lead { color:var(--muted); margin:0 0 24px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .card { padding:22px; background:var(--panel); border:1px solid var(--line); border-radius:18px; backdrop-filter:blur(10px); }
+    .card .icon { font-size:1.45rem; }
+    .card h3 { margin:12px 0 6px; font-size:1.08rem; }
+    .card p { margin:0; color:var(--muted); font-size:.94rem; }
+    .project { display:grid; grid-template-columns:1.3fr .7fr; gap:22px; align-items:center; }
+    .project h3 { margin:0 0 10px; font-size:1.35rem; }
+    .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+    .tag { color:#cbd5e1; background:rgba(148,163,184,.1); border:1px solid var(--line); border-radius:999px; padding:5px 10px; font-size:.78rem; }
+    .terminal { background:#070b15; border:1px solid var(--line); border-radius:15px; padding:18px; color:#c4f1d0; font: .85rem/1.8 ui-monospace,SFMono-Regular,Consolas,monospace; overflow-wrap:anywhere; }
+    .terminal .dim { color:#718096; }
+    .terminal .ok { color:var(--green); }
+    .contact { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:18px; }
+    footer { border-top:1px solid var(--line); padding:25px 0 35px; color:var(--muted); font-size:.86rem; }
+    @media (max-width:760px) {
+      .hero { padding:72px 0 54px; }
+      .grid, .project { grid-template-columns:1fr; }
+      .navlinks { gap:12px; font-size:.82rem; }
+      .navlinks a:nth-child(2) { display:none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#" style="text-decoration:none">AP<span>.</span></a>
+        <div class="navlinks">
+          <a href="#about">About</a>
+          <a href="#stack">Technology</a>
+          <a href="#project">Project</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="hero" id="about">
+        <div class="eyebrow">Developer portfolio · Italy</div>
+        <h1>Building reliable software.<br><span class="gradient">Learning to scale it.</span></h1>
+        <p class="intro">
+          Hi, I'm <strong>Antonio Parroni</strong> — a software developer focused on
+          DevOps, cloud infrastructure, automation and continuous delivery.
+          I enjoy understanding how systems work, making deployments repeatable,
+          and improving reliability one step at a time.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/AntonioParroni" target="_blank" rel="noopener noreferrer">↗ View my GitHub</a>
+          <a class="button" href="#project">Explore my work ↓</a>
+        </div>
+      </section>
+
+      <section id="stack">
+        <h2 class="section-title">What I'm working with</h2>
+        <p class="section-lead">A practical, hands-on approach to modern software delivery.</p>
+        <div class="grid">
+          <article class="card">
+            <div class="icon">☁️</div>
+            <h3>Cloud & Infrastructure</h3>
+            <p>AWS EC2, ECR, IAM, Linux, networking, security groups and least-privilege access.</p>
+          </article>
+          <article class="card">
+            <div class="icon">⚙️</div>
+            <h3>Containers & Automation</h3>
+            <p>Docker, Docker Compose, Nginx reverse proxy, GitHub Actions and CI/CD workflows.</p>
+          </article>
+          <article class="card">
+            <div class="icon">⌨️</div>
+            <h3>Software Engineering</h3>
+            <p>C#, .NET, REST APIs, PostgreSQL, Java, TypeScript and practical testing.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="project">
+        <h2 class="section-title">Featured project</h2>
+        <p class="section-lead">A live, evolving DevOps portfolio project.</p>
+        <div class="card project">
+          <div>
+            <h3>DevOps Portfolio API</h3>
+            <p>
+              A containerized .NET API backed by PostgreSQL, built and tested with
+              GitHub Actions, published to Amazon ECR, and deployed to an AWS EC2
+              instance. Nginx acts as the public reverse proxy while the API and
+              database remain on a private Docker network.
+            </p>
+            <div class="tags">
+              <span class="tag">.NET</span><span class="tag">Docker</span>
+              <span class="tag">PostgreSQL</span><span class="tag">Nginx</span>
+              <span class="tag">GitHub Actions</span><span class="tag">AWS</span>
+            </div>
+            <div class="actions">
+              <a class="button primary" href="https://github.com/AntonioParroni/devops-portfolio" target="_blank" rel="noopener noreferrer">↗ Source code</a>
+            </div>
+          </div>
+          <div class="terminal" aria-label="Deployment architecture">
+            <div class="dim">$ deployment status</div>
+            <div class="ok">● EC2 instance — running</div>
+            <div class="ok">● Nginx reverse proxy — online</div>
+            <div class="ok">● .NET API — healthy</div>
+            <div class="ok">● PostgreSQL — healthy</div>
+            <div class="dim" style="margin-top:12px">$ curl /health</div>
+            <div>{ "status": "healthy" }</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="card contact">
+          <div>
+            <h2 class="section-title">Let's build something reliable.</h2>
+            <p class="section-lead" style="margin-bottom:0">I'm always interested in learning, collaboration and new engineering challenges.</p>
+          </div>
+          <a class="button primary" href="https://github.com/AntonioParroni" target="_blank" rel="noopener noreferrer">Find me on GitHub ↗</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> Antonio Parroni · Built with HTML & CSS · Deployed on AWS EC2</div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
+
