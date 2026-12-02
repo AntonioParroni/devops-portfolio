@@ -26,6 +26,16 @@ services:
   api:
     image: ${ECR_REGISTRY}/antonio/devopsportfolio-api:${IMAGE_TAG:?Define IMAGE_TAG in .env}
     restart: unless-stopped
+    
+    logging:
+      driver: awslogs
+      options:
+        awslogs-region: eu-north-1
+        awslogs-group: /devops-portfolio/api
+        awslogs-stream: api
+        awslogs-create-group: "false"
+        mode: non-blocking
+        max-buffer-size: 4m
 
     environment:
       ASPNETCORE_URLS: http://+:8080
@@ -41,6 +51,16 @@ services:
   nginx:
     image: nginx:alpine
     restart: unless-stopped
+
+    logging:
+      driver: awslogs
+      options:
+        awslogs-region: eu-north-1
+        awslogs-group: /devops-portfolio/nginx
+        awslogs-stream: nginx
+        awslogs-create-group: "false"
+        mode: non-blocking
+        max-buffer-size: 4m    
 
     ports:
       - "80:80"
