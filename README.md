@@ -8,6 +8,12 @@
 
 A progressive DevOps learning project.
 
+
+
+https://antonioparroni.is-a.dev/
+
+http://13.62.185.152
+
 ## Technologies
 - C#
 - .NET
